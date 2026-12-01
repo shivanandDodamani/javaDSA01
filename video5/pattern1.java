@@ -1,6 +1,5 @@
 package video5;
 
-import java.util.*;
 
 public class pattern1 {
     public static void main(String args[]) {
